@@ -1,0 +1,7 @@
+services:
+  mail-dev:
+    image: maildev/maildev
+    container_name: ecom-mail-dev
+    ports:
+      - "1080:1080"
+      - "1025:1025"
